@@ -1,0 +1,234 @@
+/* --- RESET & BASIC CONFIG --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0612;
+  color: #ffffff;
+  font-family: 'Prompt', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo, .btn-neon, .cyber-tag {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+/* --- NEON PINK EFFECTS --- */
+.neon-text {
+  color: #ff007f;
+  text-shadow: 0 0 5px #ff007f, 0 0 15px #ff007f, 0 0 30px #ff007f;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(10, 6, 18, 0.8);
+  border-bottom: 1px solid #ff007f;
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff007f;
+  text-shadow: 0 0 10px #ff007f;
+}
+
+/* --- SECTIONS & LAYOUT --- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 0;
+  border-bottom: 1px dashed rgba(255, 0, 127, 0.2);
+}
+
+.section-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 50px;
+  color: #fff;
+}
+
+/* --- HOME SECTION --- */
+.home-section .content {
+  max-width: 700px;
+}
+
+.cyber-tag {
+  color: #00ffff;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+  text-shadow: 0 0 5px #00ffff;
+}
+
+.home-section h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.sub-title {
+  font-size: 1.5rem;
+  color: #e0e0e0;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.description {
+  margin-bottom: 40px;
+  color: #b0b0b0;
+  font-size: 1.1rem;
+}
+
+/* --- NEON BUTTON --- */
+.btn-neon {
+  display: inline-block;
+  padding: 12px 30px;
+  color: #ff007f;
+  border: 2px solid #ff007f;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+}
+
+.btn-neon:hover {
+  background: #ff007f;
+  color: #fff;
+  box-shadow: 0 0 20px #ff007f, 0 0 40px #ff007f;
+}
+
+/* --- SKILLS SECTION --- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.skill-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 0, 127, 0.4);
+  padding: 25px;
+  border-radius: 5px;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-card:hover {
+  border-color: #ff007f;
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.4);
+  transform: translateY(-5px);
+}
+
+.skill-card h3 {
+  color: #ff007f;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.skill-card p {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  background: #1a1025;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress {
+  background: #ff007f;
+  height: 100%;
+  box-shadow: 0 0 10px #ff007f;
+}
+
+/* --- CONTACT SECTION --- */
+.contact-box {
+  background: rgba(255, 0, 127, 0.05);
+  border: 2px solid #ff007f;
+  padding: 50px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(255, 0, 127, 0.2);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-intro {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+  line-height: 2;
+  color: #ddd;
+}
+
+.contact-info strong {
+  color: #ff007f;
+  margin-right: 10px;
+}
+
+/* --- FOOTER --- */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid rgba(255, 0, 127, 0.3);
+  font-size: 0.8rem;
+  color: #888;
+  background: #060309;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .home-section h1 {
+    font-size: 2rem;
+  }
+}
